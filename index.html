@@ -39,5 +39,83 @@
     </footer>
 
     <script src="script.js"></script>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pokhara Road Reporter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pokhara Road Reporter</h1>
+        <p>Safer roads, stronger communities.</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Report a Damaged Road</h2>
+            <p>
+                Help identify road hazards in Pokhara.
+                Never stand in traffic to take a photo.
+            </p>
+
+            <form id="reportForm">
+
+                <label for="roadName">
+                    Road name or nearby landmark
+                </label>
+                <input type="text" id="roadName"
+                    placeholder="e.g. Lakeside, Pokhara"
+                    maxlength="150" required>
+
+                <label for="ward">Ward number</label>
+                <input type="number" id="ward"
+                    min="1" max="33" required>
+
+                <label for="damageType">Damage type</label>
+                <select id="damageType" required>
+                    <option value="">Select damage type</option>
+                    <option>Pothole</option>
+                    <option>Road crack</option>
+                    <option>Broken drainage</option>
+                    <option>Waterlogging</option>
+                    <option>Road collapse</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="severity">Severity</label>
+                <select id="severity" required>
+                    <option value="">Select severity</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <label for="description">
+                    Describe the problem
+                </label>
+                <textarea id="description"
+                    rows="4" maxlength="1000"
+                    placeholder="Describe the damage and location"
+                    required></textarea>
+
+                <button type="submit">Preview Report</button>
+            </form>
+
+            <p id="result" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pokhara Road Reporter | Community Project</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
+
+
